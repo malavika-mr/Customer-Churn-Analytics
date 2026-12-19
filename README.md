@@ -7,6 +7,7 @@ This project analyses customer churn using the IBM Telco Customer Churn dataset.
 - Microsoft Excel
 - Python (Pandas, Matplotlib)
 - MySQL
+- Power BI
 - GitHub
 
 ## Dataset
@@ -36,6 +37,8 @@ This project analyses customer churn using the IBM Telco Customer Churn dataset.
 - customer_churn_analysis.sql – SQL queries
 - Customer_Churn_Analysis.xlsx – Excel analysis workbook
 - Screenshots – Python charts and SQL analysis screenshot
+- Customer_Churn_Dashboard.pbix – Power BI dashboard file
+- customer_churn_dashboard.png – Power BI dashboard screenshot
 
 ## Conclusion
 The analysis indicates that customers with month-to-month contracts, fiber optic internet service, and electronic check payments have higher churn rates. These findings can help businesses identify customer groups that may need improved retention strategies.
