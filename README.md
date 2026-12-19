@@ -1,2 +1,41 @@
-# Customer-Churn-Analytics
-Customer churn analysis using Python, SQL, Excel and Power BI.
+# Customer Churn Analytics
+
+## Project Overview
+This project analyses customer churn using the IBM Telco Customer Churn dataset. The goal is to identify customer behaviour patterns and understand the factors associated with customer churn.
+
+## Tools & Technologies
+- Microsoft Excel
+- Python (Pandas, Matplotlib)
+- MySQL
+- GitHub
+
+## Dataset
+- Total customers: 7,043
+- Total columns: 21
+- Missing values: 11 in TotalCharges
+- Duplicate customer IDs: 0
+
+## Analysis Performed
+- Data cleaning and validation
+- Overall customer churn analysis
+- Churn analysis by contract type
+- Churn analysis by internet service
+- Payment method analysis
+- Customer tenure analysis
+- SQL queries and Python visualisations
+
+## Key Findings
+- Overall churn rate: 26.54%
+- Month-to-month contract churn: 42.71%
+- Fiber optic customer churn: 41.89%
+- Electronic check payment churn: 45.29%
+- Average monthly charges: 64.76
+
+## Project Structure
+- Python_Analysis – Python analysis script
+- SQL_Analysis – SQL queries
+- Excel_Analysis – Excel workbook
+- Screenshots – Analysis outputs and visualisations
+
+## Conclusion
+The analysis indicates that customers with month-to-month contracts, fiber optic internet service, and electronic check payments have higher churn rates. These findings can help businesses identify customer groups that may need improved retention strategies.
