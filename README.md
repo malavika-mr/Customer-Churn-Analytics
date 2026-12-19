@@ -31,11 +31,11 @@ This project analyses customer churn using the IBM Telco Customer Churn dataset.
 - Electronic check payment churn: 45.29%
 - Average monthly charges: 64.76
 
-## Project Structure
-- Python_Analysis – Python analysis script
-- SQL_Analysis – SQL queries
-- Excel_Analysis – Excel workbook
-- Screenshots – Analysis outputs and visualisations
+## Project Files
+- customer_churn_analysis.py – Python analysis script
+- customer_churn_analysis.sql – SQL queries
+- Customer_Churn_Analysis.xlsx – Excel analysis workbook
+- Screenshots – Python charts and SQL analysis screenshot
 
 ## Conclusion
 The analysis indicates that customers with month-to-month contracts, fiber optic internet service, and electronic check payments have higher churn rates. These findings can help businesses identify customer groups that may need improved retention strategies.
